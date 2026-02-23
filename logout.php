@@ -1,0 +1,7 @@
+<?php
+// logout.php - Đăng xuất
+session_start();
+session_destroy();
+header("Location: index.php");
+exit();
+?>
